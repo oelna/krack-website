@@ -264,7 +264,7 @@ header {
 					transition: background-color 0.25s ease;
 
 					&:is(:hover, :focus),
-					[aria-current] & {
+					&:is([aria-current]) {
 						text-decoration: underline;
 						text-decoration-thickness: 0.1em;
 
@@ -359,6 +359,8 @@ main {
 			details {
 				border: 1px solid #ccc;
 				max-width: 35ch;
+
+				& + details { border-block-start: 0; }
 
 				summary {
 					list-style: none; /* required for safari 2026 */
